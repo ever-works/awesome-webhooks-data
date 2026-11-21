@@ -1,0 +1,12 @@
+name: "Beeceptor"
+description: "Beeceptor is a free online tool to mock APIs and inspect webhook requests in real time. It allows users to create mock endpoints, set rules, and view incoming payloads without writing code. A free tier is available with paid options."
+source_url: "https://beeceptor.com/"
+category: "Testing & Debugging"
+tags:
+  - "freemium"
+  - "paid"
+  - "mocking"
+  - "debugging"
+icon_url: "https://icons.duckduckgo.com/ip3/beeceptor.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://beeceptor.com/>\n"
+updated_at: "2026-11-21 01:49"

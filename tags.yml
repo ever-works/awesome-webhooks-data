@@ -1,0 +1,50 @@
+- id: api
+  name: "API"
+- id: freemium
+  name: "Freemium"
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: webhook-delivery
+  name: "Webhook Delivery"
+- id: webhook-management
+  name: "Webhook Management"
+- id: notifications
+  name: "Notifications"
+- id: open-source
+  name: "Open Source"
+- id: serverless
+  name: "Serverless"
+- id: webhook-gateway
+  name: "Webhook Gateway"
+- id: queueing
+  name: "Queueing"
+- id: tunneling
+  name: "Tunneling"
+- id: webhook-relay
+  name: "Webhook Relay"
+- id: automation
+  name: "Automation"
+- id: no-code
+  name: "No-Code"
+- id: free
+  name: "Free"
+- id: debugging
+  name: "Debugging"
+- id: http-inspector
+  name: "HTTP Inspector"
+- id: mocking
+  name: "Mocking"
+- id: localhost
+  name: "Localhost"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: specification
+  name: "Specification"
+- id: standards
+  name: "Standards"
+- id: background-jobs
+  name: "Background Jobs"
+- id: developer-platform
+  name: "Developer Platform"

@@ -1,0 +1,12 @@
+name: "Webhook Relay"
+description: "Webhook Relay is a cloud service for receiving and forwarding webhooks to local or public endpoints, with built-in tunneling and TCP/UDP support. It is used for debugging and relaying webhooks without exposing local ports directly. It offers free and paid plans."
+source_url: "https://webhookrelay.com/"
+category: "Webhook Gateways (Receiving)"
+tags:
+  - "freemium"
+  - "paid"
+  - "tunneling"
+  - "webhook-relay"
+icon_url: "https://icons.duckduckgo.com/ip3/webhookrelay.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://webhookrelay.com/>\n"
+updated_at: "2026-11-21 01:49"

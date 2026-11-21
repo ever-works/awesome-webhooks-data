@@ -1,0 +1,13 @@
+name: "Hookdeck"
+description: "Hookdeck is a webhook gateway that receives, queues, and routes webhooks with built-in retries, monitoring, and rate limiting. It is aimed at teams consuming webhooks from providers like Stripe and Shopify. It offers a free tier and paid plans."
+source_url: "https://www.hookdeck.com/"
+category: "Webhook Gateways (Receiving)"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "webhook-gateway"
+  - "queueing"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hookdeck.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.hookdeck.com/>\n"
+updated_at: "2026-11-21 01:49"

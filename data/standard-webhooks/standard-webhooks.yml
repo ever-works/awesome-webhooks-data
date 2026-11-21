@@ -1,0 +1,11 @@
+name: "Standard Webhooks"
+description: "Standard Webhooks is an open specification that defines a common format and delivery contract for webhooks. It aims to improve interoperability between webhook senders and receivers. The specification is freely available."
+source_url: "https://standardwebhooks.com/"
+category: "Standards & Specs"
+tags:
+  - "free"
+  - "specification"
+  - "standards"
+icon_url: "https://icons.duckduckgo.com/ip3/standardwebhooks.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://standardwebhooks.com/>\n"
+updated_at: "2026-11-21 01:49"

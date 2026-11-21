@@ -1,0 +1,13 @@
+name: "Zapier Webhooks"
+description: "Zapier Webhooks allows users to create custom webhook URLs to receive data and trigger automated workflows across thousands of apps. It is part of the Zapier automation platform and supports catch, POST, and custom request hooks. A free plan is available with paid tiers for higher usage."
+source_url: "https://zapier.com/"
+category: "Webhook Gateways (Receiving)"
+tags:
+  - "freemium"
+  - "paid"
+  - "automation"
+  - "api"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/zapier.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://zapier.com/>\n"
+updated_at: "2026-11-21 01:49"

@@ -1,0 +1,12 @@
+name: "Webhook.site"
+description: "Webhook.site provides a temporary URL to inspect, test, and debug incoming HTTP requests and webhooks in real time. It includes request history, response customization, and webhook forwarding. The core service is free to use."
+source_url: "https://webhook.site/"
+category: "Testing & Debugging"
+tags:
+  - "free"
+  - "api"
+  - "debugging"
+  - "http-inspector"
+icon_url: "https://icons.duckduckgo.com/ip3/webhook.site.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://webhook.site/>\n"
+updated_at: "2026-11-21 01:49"

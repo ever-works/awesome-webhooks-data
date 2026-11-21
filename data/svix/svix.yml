@@ -1,0 +1,13 @@
+name: "Svix"
+description: "Svix is a webhook delivery service that provides APIs for sending reliable webhooks with retries, logging, and enterprise-grade deliverability. It is designed for developers who need to send webhooks to customers at scale. Pricing is freemium with paid tiers."
+source_url: "https://www.svix.com/"
+category: "Webhooks as a Service (Sending)"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "webhook-delivery"
+icon_url: "https://icons.duckduckgo.com/ip3/www.svix.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.svix.com/>\n"
+updated_at: "2026-11-21 01:49"

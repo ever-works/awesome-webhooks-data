@@ -1,0 +1,12 @@
+name: "Localtunnel"
+description: "Localtunnel is an open-source tool that exposes localhost to the web via a public URL, requiring no server deployment. It is commonly used for webhook debugging and sharing local web servers. It is self-hosted and free."
+source_url: "https://github.com/localtunnel/localtunnel"
+category: "Tunnels"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+  - "tunneling"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/localtunnel/localtunnel>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 01:49"

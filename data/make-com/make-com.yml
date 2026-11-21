@@ -1,0 +1,13 @@
+name: "Make.com"
+description: "Make (formerly Integromat) is a visual automation platform that can receive webhooks and route data between applications. It provides a drag-and-drop builder for webhook-based scenarios and supports custom HTTP requests. It offers a free plan and paid subscriptions."
+source_url: "https://www.make.com/"
+category: "Webhook Gateways (Receiving)"
+tags:
+  - "freemium"
+  - "paid"
+  - "automation"
+  - "no-code"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.make.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.make.com/>\n"
+updated_at: "2026-11-21 01:49"

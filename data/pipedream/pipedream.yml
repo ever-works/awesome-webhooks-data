@@ -1,0 +1,13 @@
+name: "Pipedream"
+description: "Pipedream is a serverless integration platform that enables developers to build workflows triggered by HTTP webhooks. It includes request inspection, code steps, and connections to hundreds of APIs. It offers a generous free tier and paid plans."
+source_url: "https://pipedream.com/"
+category: "Webhook Gateways (Receiving)"
+tags:
+  - "freemium"
+  - "paid"
+  - "serverless"
+  - "api"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/pipedream.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pipedream.com/>\n"
+updated_at: "2026-11-21 01:49"

@@ -1,0 +1,13 @@
+name: "ngrok"
+description: "ngrok is a tunneling service that exposes local servers behind NATs or firewalls to the public internet via secure tunnels. It is widely used for webhook development and testing by providing public URLs for localhost. It offers a free plan and paid commercial tiers."
+source_url: "https://ngrok.com/"
+category: "Tunnels"
+tags:
+  - "freemium"
+  - "paid"
+  - "tunneling"
+  - "localhost"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/ngrok.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ngrok.com/>\n"
+updated_at: "2026-11-21 01:49"

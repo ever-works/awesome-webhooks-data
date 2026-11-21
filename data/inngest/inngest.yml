@@ -1,0 +1,13 @@
+name: "Inngest"
+description: "Inngest is a serverless workflow platform that uses events and webhooks to trigger durable functions without managing infrastructure. It offers an open-source SDK and a managed cloud service. Pricing includes a free tier and paid plans."
+source_url: "https://www.inngest.com/"
+category: "Webhooks as a Service (Sending)"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+  - "open-source"
+  - "serverless"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inngest.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.inngest.com/>\n"
+updated_at: "2026-11-21 01:49"

@@ -1,0 +1,11 @@
+name: "Smee.io"
+description: "Smee.io is a simple webhook relay service that forwards webhook payloads to a local client for testing without exposing a public server. It is commonly used for GitHub webhook development. The service is free."
+source_url: "https://smee.io/"
+category: "Testing & Debugging"
+tags:
+  - "free"
+  - "debugging"
+  - "webhook-relay"
+icon_url: "https://icons.duckduckgo.com/ip3/smee.io.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://smee.io/>\n"
+updated_at: "2026-11-21 01:49"

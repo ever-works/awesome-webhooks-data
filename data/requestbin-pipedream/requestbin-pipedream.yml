@@ -1,0 +1,11 @@
+name: "RequestBin (Pipedream)"
+description: "RequestBin is a webhook testing tool that gives users a public URL to capture and inspect HTTP requests. It is operated by Pipedream and allows debugging of webhook payloads and headers. It is free to use."
+source_url: "https://requestbin.com/"
+category: "Testing & Debugging"
+tags:
+  - "free"
+  - "debugging"
+  - "http-inspector"
+icon_url: "https://icons.duckduckgo.com/ip3/requestbin.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://requestbin.com/>\n"
+updated_at: "2026-11-21 01:49"
