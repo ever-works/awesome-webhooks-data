@@ -1,0 +1,11 @@
+name: "HookKeep"
+description: "HookKeep gives developers a temporary URL to inspect webhook headers and payloads without signing up. Free and paid accounts provide permanent endpoints with searchable request history."
+source_url: "https://hookkeep.com/"
+category: "Testing & Debugging"
+tags:
+  - "freemium"
+  - "debugging"
+  - "http-inspector"
+icon_url: "https://hookkeep.com/favicon.ico"
+markdown: "## Pricing\n\nThe temporary tester is free without signup. A free account includes one permanent endpoint, 1,000 requests a month and seven days of history. The paid plan includes five endpoints, 50,000 requests a month, 60 days of history for new captures and hosted replay. It costs $29 a month, charged when you subscribe, with no trial.\n\n## Links\n\n- Website: <https://hookkeep.com/>\n- Tester: <https://hookkeep.com/test>\n- Pricing: <https://hookkeep.com/pricing>\n"
+updated_at: "2026-12-19 12:47"
